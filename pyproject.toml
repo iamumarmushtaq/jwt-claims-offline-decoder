@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jwt-claims-offline-decoder"
+version = "0.1.0"
+description = "Decode a JWT offline and flag risky claims and headers, without ever verifying or sending it."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Umar Mushtaq" }]
+requires-python = ">=3.10"
+keywords = ["jwt", "json-web-token", "oauth", "appsec", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://github.com/iamumarmushtaq/jwt-claims-offline-decoder"
+
+[project.scripts]
+jwt-claims-offline-decoder = "jwt_claims_offline_decoder:main"
+
+[tool.setuptools]
+py-modules = ["jwt_claims_offline_decoder"]
